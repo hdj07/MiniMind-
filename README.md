@@ -2,6 +2,11 @@
 MiniMind 训练与使用全流程指南
 学习如何训练模型参考
 https://github.com/jingyaogong/minimind
+
+自己不会弄让OpenCode 来完成项目搭建和下载对AI一句话
+https://gh-proxy.at9.net/jingyaogong/minimind    读下这个项目，我这台电脑能运行吗
+
+一边聊天一边AI给你做了
 # 🚀 MiniMind 训练与使用全流程指南
 
 本项目分为三个核心阶段：**预训练 (Pretraining)** $\rightarrow$ **指令微调 (SFT)** $\rightarrow$ **模型使用 (Inference/WebUI)**。
@@ -92,6 +97,7 @@ cd D:\xiaomoxing\minimind\scripts
 * **显卡精度**：如果你使用的是 Turing 架构显卡（如 RTX 20系列），由于不支持原生 `bf16`，日志显示 `"已回退为 float16"` 是正常现象，代码已自动处理。
 
 ### 🌡 显卡功耗与温度管理
+ 比如用RTX2070显卡训练。
 如果训练时显卡过热，可以通过管理员权限调整功耗墙：
 
 | 模式 | 命令 | 说明 |
